@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Nova Store</title>
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="products.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar container flex items-center justify-between">
+            <a class="logo" href="index.html"><span class="logo-mark">N</span> Nova<span class="accent">Store</span></a>
+            <!-- Mobile menu button -->
+            <button type="button" class="menu-button" id="menu-button"
+                    onclick="toggleMenu()" aria-label="Open navigation"
+                    aria-expanded="false" aria-controls="navigation">☰</button>
+
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active" aria-current="page">Products</a>
+                <a href="cart.html">Cart <span id="cart-count">0</span></a>
+                <a href="checkout.html">Checkout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-heading">
+            <h1>All products</h1>
+            <p>Find something you love.</p>
+        </div>
+        <div class="filters">
+            <label>Search products
+                <input type="search" id="search" oninput="filterProducts()" disabled placeholder="Search by product name">
+            </label>
+            <label>Category
+                <select id="category" onchange="filterProducts()" disabled><option value="">All categories</option></select>
+            </label>
+            <label>Sort by price
+                <select id="sort" onchange="filterProducts()" disabled>
+                    <option value="">Default</option>
+                    <option value="low">Low to high</option>
+                    <option value="high">High to low</option>
+                </select>
+            </label>
+        </div>
+        <p id="product-message" class="message" role="status">Loading products...</p>
+        <div id="product-list" class="product-grid"></div>
+    </main>
+    <!-- Website footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid grid gap-7">
+            <section class="footer-about">
+                <a class="logo footer-logo" href="index.html">
+                    <span class="logo-mark">N</span> Nova<span class="accent">Store</span>
+                </a>
+                <p>Discover beauty, fragrance and everyday favourites at NovaStore. Browse our collection and enjoy a simple online shopping experience.</p>
+            </section>
+
+            <section class="footer-links">
+                <h2>Information</h2>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Shopping cart</a>
+                <a href="checkout.html">Checkout</a>
+            </section>
+
+            <section class="footer-help">
+                <h2>Customer care</h2>
+                <details>
+                    <summary>How do I place an order?</summary>
+                    <p>Add your favourite products to the cart, then enter your delivery details at checkout.</p>
+                </details>
+                <details>
+                    <summary>How do I edit my cart?</summary>
+                    <p>Open the cart to change quantities or remove products before placing an order.</p>
+                </details>
+                <details>
+                    <summary>Can I pay online?</summary>
+                    <p>This demo store does not process online payments.</p>
+                </details>
+            </section>
+
+            <section class="footer-newsletter">
+                <h2>Subscribe to our newsletter</h2>
+                <!-- Newsletter design only: connect a real service before enabling -->
+                <fieldset class="newsletter-preview" disabled>
+                    <label for="newsletter-email">Email address</label>
+                    <input type="email" id="newsletter-email" placeholder="Enter your email address" autocomplete="email">
+                    <button type="button" class="newsletter-button" disabled>Subscribe</button>
+                </fieldset>
+                <p class="newsletter-note">Newsletter signup is not connected on this demo website.</p>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container flex flex-wrap items-center justify-between gap-2.5">
+                <span>© 2026 NovaStore. All rights reserved.</span>
+                <span>Online shopping website</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

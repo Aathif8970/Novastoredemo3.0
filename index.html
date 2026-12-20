@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Nova Store</title>
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="products.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar container flex items-center justify-between">
+            <a class="logo" href="index.html"><span class="logo-mark">N</span> Nova<span class="accent">Store</span></a>
+            <!-- Mobile view menu button -->
+            <button type="button" class="menu-button" id="menu-button"
+                    onclick="toggleMenu()" aria-label="Open navigation"
+                    aria-expanded="false" aria-controls="navigation">☰</button>
+
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Cart <span id="cart-count">0</span></a>
+                <a href="checkout.html">Checkout</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <!-- Christmas hero slider - HTML and CSS only -->
+        <section class="hero relative overflow-hidden rounded-xl" aria-label="Christmas promotions">
+            <input class="slider-choice" type="radio" name="hero-choice" id="hero-auto" aria-label="Automatic slideshow" autocomplete="off" checked>
+            <input class="slider-choice" type="radio" name="hero-choice" id="hero-one" aria-label="Christmas gifts" autocomplete="off">
+            <input class="slider-choice" type="radio" name="hero-choice" id="hero-two" aria-label="Festive beauty picks" autocomplete="off">
+            <input class="slider-choice" type="radio" name="hero-choice" id="hero-three" aria-label="Holiday shopping" autocomplete="off">
+            <input class="slider-choice" type="radio" name="hero-choice" id="hero-four" aria-label="Christmas collection" autocomplete="off">
+
+            <div class="hero-window overflow-hidden">
+                <div class="slides flex">
+                    <div class="slide relative slide-christmas">
+                        <div class="hero-copy flex flex-col justify-center items-start">
+                            <p class="hero-label">Christmas at NovaStore</p>
+                            <h1>Make this<br>Christmas special.</h1>
+                            <p>Discover festive offers and thoughtful finds for your loved ones.</p>
+                            <a href="products.html" class="hero-button">Shop now</a>
+                        </div>
+                        <img src="images/christmas-gifts.jpg" alt="Green and brown wrapped Christmas presents">
+                        <label class="slide-arrow previous grid place-items-center" for="hero-four" aria-label="Previous slide" title="Previous slide">&#10094;</label>
+                        <label class="slide-arrow next grid place-items-center" for="hero-two" aria-label="Next slide" title="Next slide">&#10095;</label>
+                    </div>
+                    <div class="slide relative slide-beauty">
+                        <div class="hero-copy flex flex-col justify-center items-start">
+                            <p class="hero-label">Festive beauty picks</p>
+                            <h2>Glow this<br>festive season.</h2>
+                            <p>Find beautiful little gifts and everyday favourites.</p>
+                            <a href="products.html" class="hero-button">Explore products</a>
+                        </div>
+                        <img src="images/festive-beauty.jpg" alt="Makeup brushes and an eyeshadow palette">
+                        <label class="slide-arrow previous grid place-items-center" for="hero-one" aria-label="Previous slide" title="Previous slide">&#10094;</label>
+                        <label class="slide-arrow next grid place-items-center" for="hero-three" aria-label="Next slide" title="Next slide">&#10095;</label>
+                    </div>
+                    <div class="slide relative slide-shopping">
+                        <div class="hero-copy flex flex-col justify-center items-start">
+                            <p class="hero-label">Holiday shopping</p>
+                            <h2>Give more joy.<br>Shop with ease.</h2>
+                            <p>Find something special for everyone on your Christmas list.</p>
+                            <a href="products.html" class="hero-button">Browse collection</a>
+                        </div>
+                        <img src="images/holiday-shopping.jpg" alt="Wrapped presents beneath a decorated Christmas tree">
+                        <label class="slide-arrow previous grid place-items-center" for="hero-two" aria-label="Previous slide" title="Previous slide">&#10094;</label>
+                        <label class="slide-arrow next grid place-items-center" for="hero-four" aria-label="Next slide" title="Next slide">&#10095;</label>
+                    </div>
+                    <!-- this main hero section  -->
+                    <div class="slide relative slide-festive-banner">
+                        <div class="festive-banner-copy">
+                            <p class="hero-label">Christmas at NovaStore</p>
+                            <h2>Season of giving.</h2>
+                            <p>Find something special for everyone.</p>
+                            <a href="products.html" class="hero-button">Explore the collection</a>
+                        </div>
+                        <label class="slide-arrow previous grid place-items-center" for="hero-three" aria-label="Previous slide" title="Previous slide">&#10094;</label>
+                        <label class="slide-arrow next grid place-items-center" for="hero-one" aria-label="Next slide" title="Next slide">&#10095;</label>
+                    </div>
+                    <div class="slide relative slide-christmas clone-slide" aria-hidden="true">
+                        <div class="hero-copy flex flex-col justify-center items-start">
+                            <p class="hero-label">Christmas at NovaStore</p>
+                            <h2>Make this<br>Christmas special.</h2>
+                            <p>Discover festive offers and thoughtful finds for your loved ones.</p>
+                            <a href="products.html" class="hero-button" tabindex="-1">Shop now</a>
+                        </div>
+                        <img src="images/christmas-gifts.jpg" alt="">
+                        <label class="slide-arrow previous grid place-items-center" for="hero-four" aria-label="Previous slide" title="Previous slide">&#10094;</label>
+                        <label class="slide-arrow next grid place-items-center" for="hero-two" aria-label="Next slide" title="Next slide">&#10095;</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Click a dot to choose a slide or auto restrt automatic moments-->
+            <div class="slide-controls flex items-center gap-2">
+                <label for="hero-one" class="dot" aria-label="Christmas gifts" title="Christmas gifts"></label>
+                <label for="hero-two" class="dot" aria-label="Festive beauty picks" title="Festive beauty picks"></label>
+                <label for="hero-three" class="dot" aria-label="Holiday shopping" title="Holiday shopping"></label>
+                <label for="hero-four" class="dot" aria-label="Christmas collection" title="Christmas collection"></label>
+                <label for="hero-auto" class="auto-slide" title="Restart automatic slide" aria-label="Restart automatic slide">Auto</label>
+            </div>
+        </section>
+        <!-- Brand carousel  - display only (can't click the brands) -->
+        <section class="brand-section relative" aria-labelledby="brand-heading">
+            <h2 id="brand-heading">Brands</h2>
+            <input class="slider-choice" type="radio" name="brand-choice" id="brands-first" aria-label="First five brands" autocomplete="off" checked>
+            <input class="slider-choice" type="radio" name="brand-choice" id="brands-second" aria-label="Next five brands" autocomplete="off">
+
+            <div class="brand-slider flex items-center gap-2.5">
+                <label class="brand-arrow grid place-items-center" for="brands-first" title="Previous brands" aria-label="Previous brands">‹</label>
+                <div class="brand-list">
+                    <div class="brand-group first-brands grid" role="list" aria-label="First five brands" tabindex="0">
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">
+                            <img src="images/brands/chanel.png" alt="Chanel">
+                        </div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">
+                            <img src="images/brands/dior.png" alt="Dior">
+                        </div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">
+                            <img src="images/brands/gucci.png" alt="Gucci">
+                        </div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">
+                            <img src="images/brands/calvin-klein.png" alt="Calvin Klein">
+                        </div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">
+                            <img src="images/brands/dolce-gabbana.png" alt="Dolce &amp; Gabbana">
+                        </div>
+                    </div>
+                    <div class="brand-group second-brands grid" role="list" aria-label="Next five brands" tabindex="0">
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">Essence</div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">Glamour Beauty</div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">Velvet Touch</div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">Chic Cosmetics</div>
+                        <div class="brand-card flex items-center justify-center text-center" role="listitem">Nail Couture</div>
+                    </div>
+                </div>
+                <label class="brand-arrow grid place-items-center" for="brands-second" title="Next brands" aria-label="Next brands">›</label>
+            </div>
+        </section>
+    <!------Featured products ------->
+        <section class="section-heading">
+            <h2>Featured products</h2>
+            <a href="products.html" class="text-link">View all products</a>
+        </section>
+        <p id="product-message" class="message" role="status">Loading products...</p>
+        <div id="featured-products" class="product-grid"></div>
+        <!-- Shopping experience section -->
+        <section class="experience-section" aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Experience the Difference</h2>
+            <div class="experience-line"></div>
+            <p class="experience-intro">Discover a better shopping experience at NovaStore. Explore our wide range of products, enjoy special offers and find your everyday favourites in one convenient place.</p>
+            <div class="experience-grid grid">
+                <div class="experience-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 5h11v11H3z M14 9h4l3 4v3h-7 M1 8h2 M1 11h2"/><circle cx="7" cy="17" r="2"/><circle cx="18" cy="17" r="2"/>
+                    </svg>
+                    <h3>Delivery Details</h3>
+                </div>
+                <div class="experience-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v4h6V3 M8 12l2 2 4-4 M8 17h8"/>
+                    </svg>
+                    <h3>Easy Ordering</h3>
+                </div>
+                <div class="experience-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 3h9l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1"/><path d="m10 15 5-5"/>
+                    </svg>
+                    <h3>Special Offers</h3>
+                </div>
+                <div class="experience-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 10a9 9 0 0 1 15-5l3 3 M21 3v5h-5 M21 14a9 9 0 0 1-15 5l-3-3 M3 21v-5h5"/>
+                    </svg>
+                    <h3>Flexible Shopping</h3>
+                </div>
+                <div class="experience-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18 M7 15h3 M14 14l2 2 3-3"/>
+                    </svg>
+                    <h3>Simple Checkout</h3>
+                </div>
+                <div class="experience-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <h3>Wide Product Selection</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Website footer  down one ----- -->
+    <footer class="site-footer">
+        <div class="container footer-grid grid gap-7">
+            <section class="footer-about">
+                <a class="logo footer-logo" href="index.html">
+                    <span class="logo-mark">N</span> Nova<span class="accent">Store</span>
+                </a>
+                <p>Discover beauty, fragrance and everyday favourites at NovaStore. Browse our collection and enjoy a simple online shopping experience.</p>
+            </section>
+
+            <section class="footer-links">
+                <h2>Information</h2>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Shopping cart</a>
+                <a href="checkout.html">Checkout</a>
+            </section>
+
+            <section class="footer-help">
+                <h2>Customer care</h2>
+                <details>
+                    <summary>How do I place an order?</summary>
+                    <p>Add your favourite products to the cart, then enter your delivery details at checkout.</p>
+                </details>
+                <details>
+                    <summary>How do I edit my cart?</summary>
+                    <p>Open the cart to change quantities or remove products before placing an order.</p>
+                </details>
+                <details>
+                    <summary>Can I pay online?</summary>
+                    <p>This demo store does not process online payments.</p>
+                </details>
+            </section>
+
+            <section class="footer-newsletter">
+                <h2>Subscribe to our newsletter</h2>
+                <!-- Newsletter design only: connect a real service before enabling -->
+                <fieldset class="newsletter-preview" disabled>
+                    <label for="newsletter-email">Email address</label>
+                    <input type="email" id="newsletter-email" placeholder="Enter your email address" autocomplete="email">
+                    <button type="button" class="newsletter-button" disabled>Subscribe</button>
+                </fieldset>
+                <p class="newsletter-note">Newsletter signup is not connected on this demo website.</p>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container flex flex-wrap items-center justify-between gap-2.5">
+                <span>© 2026 NovaStore. All rights reserved.</span>
+                <span>Online shopping website</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
