@@ -1,0 +1,1 @@
+I developed an online shopping website using HTML, CSS, JavaScript, and Tailwind CSS. The website includes product browsing, a shopping cart, and a checkout page. I also created a responsive design to make the website user-friendly on both desktop and mobile devices. This project helped me improve my front-end web development skills.
