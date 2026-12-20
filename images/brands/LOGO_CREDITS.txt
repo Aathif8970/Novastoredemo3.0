@@ -1,0 +1,27 @@
+NOVASTORE — BRAND LOGO CREDITS
+
+These existing wordmarks were downloaded from Wikimedia Commons and converted
+from SVG to PNG for local use in this demo catalogue. They are not AI-generated.
+The marks belong to their respective owners and identify products in the
+DummyJSON demo catalogue. Inclusion does not imply brand sponsorship, official
+reseller status or affiliation.
+
+chanel.png
+https://commons.wikimedia.org/wiki/File:Chanel_logo.svg
+
+dior.png
+https://commons.wikimedia.org/wiki/File:Dior_Logo.svg
+
+gucci.png
+https://commons.wikimedia.org/wiki/File:Gucci_Logo.svg
+
+calvin-klein.png
+https://commons.wikimedia.org/wiki/File:Calvin_klein_logo_web23.svg
+
+dolce-gabbana.png
+https://commons.wikimedia.org/wiki/File:Dolce_%26_Gabbana_-_logo_(Italy,_1985-).svg
+
+The remaining five brands are written as plain text instead of using
+unverified or invented logos. All ten names were verified in the live
+DummyJSON products endpoint at the time of the update:
+https://dummyjson.com/products?limit=10

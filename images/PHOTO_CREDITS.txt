@@ -1,0 +1,29 @@
+NOVASTORE - REAL PHOTO CREDITS
+
+All five hero-slider photographs were downloaded from Pexels. They are real
+stock photographs published in 2019–2021, not AI-generated assets.
+They are stored locally in this folder, so the hero slider does not need
+internet access to load these images.
+
+christmas-gifts.jpg
+Wrapped Presents by Lucie Liz (2019).
+https://www.pexels.com/photo/wrapped-presents-3298041/
+
+festive-beauty.jpg
+Close-Up Shot of Cosmetic Products by Kaboompics (2020).
+https://www.pexels.com/photo/close-up-shot-of-cosmetic-products-4889714/
+
+holiday-shopping.jpg
+Christmas Gifts Under the Christmas Tree by ROMAN ODINTSOV (2020).
+https://www.pexels.com/photo/christmas-gifts-under-the-christmas-tree-6334663/
+
+christmas-decor.jpg
+Christmas Ornaments on a Green Background by Kaboompics (2020).
+https://www.pexels.com/photo/christmas-ornaments-on-a-green-background-5485111/
+
+christmas-background.jpg
+Pine Leaves and Christmas Balls on a Green Background by Kaboompics (2020).
+https://www.pexels.com/photo/pine-leaves-and-christmas-balls-on-a-green-background-5485110/
+
+Pexels license: https://www.pexels.com/legal-pages/license/
+The photographs are used as illustrative imagery for this demo website.
